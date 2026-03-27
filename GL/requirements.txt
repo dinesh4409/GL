@@ -1,0 +1,8 @@
+Flask
+joblib
+psutil
+requests
+pynput
+pywin32
+scikit-learn
+numpy
